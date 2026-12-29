@@ -1,75 +1,51 @@
 # 👋 Hi, I'm Fabio
 
-💻 Full-Stack Software Engineer specialized in .NET and modern web technologies.  
-🚀 Passionate about AI-assisted development, scalable architectures, and workflow optimization.
+💻 Software Engineer with 4+ years of experience building and evolving enterprise web applications and workflow systems in **C#/.NET**, **SQL Server**, and **Vue.js**.  
+🚀 Focused on clean, maintainable code, complex business processes, and practical AI-assisted development workflows.
 
 ---
 
 ## 🧠 About Me
 
-I am a full-stack developer with experience in C#, .NET, SQL Server, and front-end technologies like Vue.js, JavaScript, HTML, CSS, and Bootstrap.
+I work on modular and legacy enterprise codebases—covering multi-stage approval workflows, vendor and contract management platforms, external system integrations (such as SAP), and migrating a legacy banking regulatory management system while preserving business rules and data integrity.
 
-I work with MVC design patterns, LINQ, Git/GitHub, Docker, and Microsoft Azure.  
-I also have experience in Business Process Management (BPM), designing and optimizing digital workflows through software solutions.
-
-I am particularly interested in AI-assisted development and LLM-based systems.  
-I work with:
-- GitHub Copilot (Agentic Coding)
-- Prompt engineering
-- Retrieval-Augmented Generation (RAG)
-- MCP server integrations
-- Cloud-based AI solutions
+Day to day, I take ownership of feature delivery, database design and query optimization, client UAT sessions, and mentoring incoming interns. I also contribute to testing, refining conventions, and rolling out internal AI agentic workflows (instructions, skills, agents, hooks) across the team.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Tech Stack & Practices
 
-**Backend**
-- C#, .NET, ASP.NET MVC
-- SQL Server
-- LINQ
+**Backend & Data**
+- C#, .NET (ASP.NET MVC, Razor)
+- SQL Server (Tables, Views, Stored Procedures, Query Performance)
+- Entity Framework, LINQ
+- External System Integrations (e.g., SAP)
 
 **Frontend**
 - Vue.js
 - JavaScript
-- HTML5 / CSS3
-- Bootstrap
+- HTML5, CSS3, Bootstrap
 
 **Cloud & DevOps**
-- Microsoft Azure
-- Docker
-- Git & GitHub
+- Microsoft Azure (VMs, Load Balancing basics)
+- Azure DevOps, YAML Build/Release Pipelines
+- Git, GitFlow, GitHub
 
-**AI & Architecture**
-- LLM integration
-- RAG pipelines
-- Prompt engineering
-- Software design & scalable systems
+**Engineering Practices & AI**
+- OOP & SOLID Principles
+- Unit Testing (xUnit)
+- Agile / Scrum, BPM / Workflow Systems, Secure Coding
+- AI-assisted development (GitHub Copilot & internal agentic workflows)
 
 ---
 
 ## 📜 Certifications
 
-- Overnet Secure Coding
-- GitHub Copilot (Udemy)
-
----
-
-## 🤝 Soft Skills
-
-- Problem solving & lateral thinking
-- Agile / Scrum methodology
-- Professional communication
-- Workflow optimization mindset
-- Time management
+- **Secure Coding** — OverNet
+- **GitHub Copilot for Agentic Coding** — Udemy
 
 ---
 
 ## 📫 Let's Connect
-- LinkedIn: https://www.linkedin.com/in/fabio-ghidella/
 
-Open to opportunities in:
-- Full-Stack Development
-- Backend Engineering
-- AI-integrated applications
-- Cloud-based software systems
+- LinkedIn: [linkedin.com/in/fabio-ghidella](https://www.linkedin.com/in/fabio-ghidella/)
